@@ -1,10 +1,10 @@
-# 💄 Beauty Intelligence: Review Mining & Trend Detection
+# Review Mining & Trend Detection
 
-> A production-grade NLP pipeline that mines Reddit and Sephora reviews to extract product-level sentiment, detect emerging beauty trends, and flag quality issues — built to demonstrate real-world Data Science skills for roles in beauty/e-commerce (e.g. Charlotte Tilbury).
+> A production-grade NLP pipeline that mines Reddit and Sephora reviews to extract product-level sentiment, detect emerging beauty trends, and flag quality issues — built to demonstrate real-world Data Science skills for roles in beauty/e-commerce.
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 Beauty brands invest heavily in products and marketing, yet customer signals are scattered across Reddit, review platforms, and social media. This project builds an **end-to-end intelligence pipeline** that:
 
@@ -17,7 +17,7 @@ Beauty brands invest heavily in products and marketing, yet customer signals are
 
 ---
 
-## 🗂️ Project Structure
+## Project Structure
 
 ```
 beauty-intelligence/
@@ -55,7 +55,7 @@ beauty-intelligence/
 
 ---
 
-## 🔌 Real Data Sources Used
+## Real Data Sources Used
 
 ### 1. Reddit (PRAW API — Free, Real-time)
 - **Subreddits**: `r/MakeupAddiction`, `r/SkincareAddiction`, `r/beauty`, `r/Sephora`
@@ -71,7 +71,7 @@ beauty-intelligence/
 
 ---
 
-## 🧠 ML Stack
+## ML Stack
 
 | Task | Tool | Why |
 |------|------|-----|
@@ -83,7 +83,7 @@ beauty-intelligence/
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### 1. Clone & install
 ```bash
@@ -129,7 +129,7 @@ Or run **all notebooks in order** in Jupyter for a step-by-step walkthrough.
 
 ---
 
-## 📊 Key Outputs
+## Key Outputs
 
 - **Sentiment score per product** (positive / neutral / negative %)
 - **Trending topics this week** vs last month
@@ -139,7 +139,7 @@ Or run **all notebooks in order** in Jupyter for a step-by-step walkthrough.
 
 ---
 
-## 💼 Business Context (Charlotte Tilbury angle)
+## Business Context (Charlotte Tilbury angle)
 
 Charlotte Tilbury sells across Sephora, its own DTC site, and has significant Reddit/social community. This pipeline would:
 - Alert the brand team when a product gets a surge of negative reviews (before it goes viral)
@@ -149,7 +149,7 @@ Charlotte Tilbury sells across Sephora, its own DTC site, and has significant Re
 
 ---
 
-## 🔬 Results Summary
+## Results Summary
 
 | Metric | Value |
 |--------|-------|
@@ -161,5 +161,5 @@ Charlotte Tilbury sells across Sephora, its own DTC site, and has significant Re
 
 ---
 
-## 📄 License
+## License
 MIT License — free to use and adapt.
