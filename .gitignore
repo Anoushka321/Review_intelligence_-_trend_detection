@@ -1,0 +1,41 @@
+# Credentials — NEVER commit these
+configs/config.yaml
+.env
+kaggle.json
+
+# Data files — too large for GitHub
+data/raw/
+data/processed/
+*.csv
+*.zip
+
+# Model weights
+data/processed/bertopic_model/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb~
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db

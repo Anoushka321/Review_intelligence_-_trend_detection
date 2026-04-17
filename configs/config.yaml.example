@@ -1,0 +1,86 @@
+# ============================================================
+# EXAMPLE CONFIG — copy this to config.yaml and fill in your credentials
+# DO NOT put real credentials in this file (it's committed to GitHub)
+# ============================================================
+
+reddit:
+  client_id: "YOUR_REDDIT_CLIENT_ID"
+  client_secret: "YOUR_REDDIT_CLIENT_SECRET"
+  user_agent: "beauty_intelligence_bot/1.0 by YOUR_REDDIT_USERNAME"
+  subreddits:
+    - MakeupAddiction
+    - SkincareAddiction
+    - beauty
+    - Sephora
+  posts_per_subreddit: 500
+  sort_by: "hot"
+  time_filter: "month"
+  fetch_comments: true
+  max_comments_per_post: 20
+
+brand_keywords:
+  primary:
+    - "charlotte tilbury"
+  competitor:
+    - "nars"
+    - "mac"
+    - "urban decay"
+    - "fenty"
+    - "too faced"
+  category:
+    - "foundation"
+    - "lipstick"
+    - "concealer"
+    - "blush"
+    - "highlighter"
+    - "setting spray"
+    - "mascara"
+    - "serum"
+    - "moisturiser"
+    - "moisturizer"
+
+data:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  sephora_reviews_file: "reviews_0-250.csv"
+  sephora_products_file: "product_info.csv"
+  reddit_output_file: "reddit_reviews.csv"
+  combined_output_file: "all_reviews_processed.csv"
+
+sentiment:
+  model_name: "cardiffnlp/twitter-roberta-base-sentiment-latest"
+  batch_size: 32
+  max_length: 512
+  labels:
+    negative: "negative"
+    neutral: "neutral"
+    positive: "positive"
+
+topic_model:
+  embedding_model: "sentence-transformers/all-MiniLM-L6-v2"
+  min_topic_size: 10
+  top_n_words: 10
+  language: "english"
+  save_model: true
+  model_save_path: "data/processed/bertopic_model"
+
+quality_flags:
+  negative_sentiment_threshold: 0.35
+  min_rating_threshold: 3.0
+  volume_spike_zscore: 2.5
+  quality_keywords:
+    - "broke out"
+    - "breakout"
+    - "allergic"
+    - "rash"
+    - "reaction"
+    - "burns"
+    - "irritation"
+    - "returned"
+    - "refund"
+    - "smell bad"
+
+dashboard:
+  port: 8050
+  trend_window_days: 30
+  top_n_products: 20
